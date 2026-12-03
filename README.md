@@ -13,7 +13,18 @@ I conceived the original product concepts behind two initiatives:
 - **[ConectaAEE](https://www.conectaaee.org/)** — A platform focused on inclusive education management, bringing together educational planning, collaboration, and student progress tracking.
 - **[GeoSpectra](https://www.geospectra.com.br/)** — A geospatial intelligence platform combining satellite imagery, remote sensing, and AI for agricultural monitoring and decision-making.
 
-  
+
+
+---
+
+![research](https://img.shields.io/static/v1?label=&message=research%20%26%20publications:&color=555&style=flat-square)
+[![CHAT-EDA](https://img.shields.io/static/v1?label=RECET%202026&message=CHAT-EDA%20%7C%20Published%20Research&color=111&style=flat-square&logo=googlescholar&logoColor=AAA)](https://doi.org/10.66983/recet.v7i1.5297)
+
+*Event-driven architecture for intelligent chatbots, focusing on scalability, modularity, and distributed systems.*
+
+[Read the paper](https://doi.org/10.66983/recet.v7i1.5297)
+
+
 ---
 
 ![languages](https://img.shields.io/static/v1?label=&message=languages:&color=555&style=flat-square)
@@ -84,7 +95,6 @@ I conceived the original product concepts behind two initiatives:
 ![environment](https://img.shields.io/static/v1?label=&message=environment:&color=555&style=flat-square)
 ![linux](https://img.shields.io/static/v1?logo=linux&label=&message=Linux&color=111&logoColor=AAA&style=flat-square)
 ![git](https://img.shields.io/static/v1?logo=git&label=&message=Git&color=111&logoColor=AAA&style=flat-square)
-
 
 
 
