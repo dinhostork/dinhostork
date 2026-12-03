@@ -8,6 +8,12 @@ Over the years, I've worked on projects across education, smart cities, geospati
 
 I care about building software that is maintainable, reliable and useful in real-world scenarios, with attention to architecture, code quality and the problems the product actually needs to solve.
 
+I conceived the original product concepts behind two initiatives:
+
+- **[ConectaAEE](https://www.conectaaee.org/)** — A platform focused on inclusive education management, bringing together educational planning, collaboration, and student progress tracking.
+- **[GeoSpectra](https://www.geospectra.com.br/)** — A geospatial intelligence platform combining satellite imagery, remote sensing, and AI for agricultural monitoring and decision-making.
+
+  
 ---
 
 ![languages](https://img.shields.io/static/v1?label=&message=languages:&color=555&style=flat-square)
