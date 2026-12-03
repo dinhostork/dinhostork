@@ -18,6 +18,7 @@ I conceived the original product concepts behind two initiatives:
 ---
 
 ![research](https://img.shields.io/static/v1?label=&message=research%20%26%20publications:&color=555&style=flat-square)
+
 [![CHAT-EDA](https://img.shields.io/static/v1?label=RECET%202026&message=CHAT-EDA%20%7C%20Published%20Research&color=111&style=flat-square&logo=googlescholar&logoColor=AAA)](https://doi.org/10.66983/recet.v7i1.5297)
 
 *Event-driven architecture for intelligent chatbots, focusing on scalability, modularity, and distributed systems.*
